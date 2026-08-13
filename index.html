@@ -8,6 +8,47 @@
   
   <!-- CSS Stylesheet -->
   <link rel="stylesheet" href="styles/main.css">
+
+  <!-- LocalBusiness Structured Data Schema (JSON-LD) for Local SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Stitched Up",
+    "image": "assets/images/hero_sashiko.png",
+    "description": "Professional clothing repairs, denim invisible mending, artisan sashiko visible mending, zipper replacements and upcycling workshops based in South Windsor, NSW 2756.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "South Windsor",
+      "addressLocality": "South Windsor",
+      "addressRegion": "NSW",
+      "postalCode": "2756",
+      "addressCountry": "AU"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -33.615,
+      "longitude": 150.82
+    },
+    "url": "https://stitchedup.com.au",
+    "telephone": "+61400000000",
+    "priceRange": "$$",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday"],
+        "opens": "10:00",
+        "closes": "16:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Friday",
+        "opens": "10:00",
+        "closes": "15:30"
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 
@@ -31,6 +72,7 @@
           <li><a href="#estimator" class="nav-link">Price Estimator</a></li>
           <li><a href="#impact" class="nav-link">Our Impact</a></li>
           <li><a href="#workshops" class="nav-link">Workshops</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
         </ul>
       </nav>
@@ -56,9 +98,10 @@
   </header>
 
   <!-- ==========================================
-       Hero Section (Warm Golden Linen)
+       Hero Section (Warm Golden Linen with Mesh SVG Overlay)
        ========================================== -->
   <section class="hero-section" id="hero">
+    <div class="hero-pattern-overlay" aria-hidden="true"></div>
     <div class="container hero-grid">
       <div class="hero-content fade-in-up">
         <div class="section-tag">Sustainable Textile Craft Studio</div>
@@ -81,33 +124,51 @@
           </a>
         </div>
 
+        <!-- Micro-Card Trust Badges with Hover Lift Effects -->
         <div class="hero-trust-badges">
-          <div class="trust-item">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
-              <polyline points="22 4 12 14.01 9 11.01"></polyline>
-            </svg>
-            Master Craftsmen
+          <div class="trust-card">
+            <div class="trust-card-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+            </div>
+            <div class="trust-card-text">
+              <strong>Master Craftsmen</strong>
+              <span>10+ Yrs Studio Craft</span>
+            </div>
           </div>
-          <div class="trust-item">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <circle cx="12" cy="12" r="10"></circle>
-              <polyline points="12 6 12 16 14"></polyline>
-            </svg>
-            Quick 48h Turnaround
+
+          <div class="trust-card">
+            <div class="trust-card-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 15 15"></polyline>
+              </svg>
+            </div>
+            <div class="trust-card-text">
+              <strong>Quick 48h Turnaround</strong>
+              <span>Express Service Available</span>
+            </div>
           </div>
-          <div class="trust-item">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-            </svg>
-            Quality Guarantee
+
+          <div class="trust-card">
+            <div class="trust-card-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <div class="trust-card-text">
+              <strong>Quality Guarantee</strong>
+              <span>South Windsor Studio</span>
+            </div>
           </div>
         </div>
       </div>
 
       <div class="hero-visual fade-in-up">
         <div class="hero-image-wrapper">
-          <img src="assets/images/hero_sashiko.png" alt="Craftsperson stitching denim garment with Japanese Sashiko geometric pattern in workshop studio">
+          <img src="assets/images/hero_sashiko.png" width="600" height="520" alt="Craftsperson stitching denim garment with Japanese Sashiko geometric pattern in workshop studio">
         </div>
         <div class="hero-floating-card">
           <div class="floating-icon">
@@ -281,18 +342,34 @@
         <p>Drag the slider below to compare damaged clothing with our finished Sashiko hand-stitched transformation.</p>
       </div>
 
+      <!-- Category Tab Selector -->
+      <div class="ba-tab-selector fade-in-up" role="tablist" aria-label="Before and After Repair Categories">
+        <button class="ba-tab-btn active" role="tab" aria-selected="true" aria-controls="ba-slider-container" id="tab-sashiko" data-category="sashiko">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg>
+          Sashiko Denim
+        </button>
+        <button class="ba-tab-btn" role="tab" aria-selected="false" aria-controls="ba-slider-container" id="tab-wool" data-category="wool">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M8 12h8"></path></svg>
+          Wool & Knit Darning
+        </button>
+        <button class="ba-tab-btn" role="tab" aria-selected="false" aria-controls="ba-slider-container" id="tab-zipper" data-category="zipper">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3v12"></path><path d="M18 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"></path><path d="M6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"></path></svg>
+          Zipper & Tailoring
+        </button>
+      </div>
+
       <div class="ba-wrapper fade-in-up">
-        <div class="ba-slider-container">
+        <div class="ba-slider-container" id="ba-slider-container">
           <!-- After Image (Background) -->
           <div class="ba-image ba-after">
-            <span class="ba-badge ba-badge-after">After: Sashiko Mended</span>
-            <img src="assets/images/service_sashiko.png" alt="Detailed Sashiko embroidered denim jacket with white geometric stitching">
+            <span class="ba-badge ba-badge-after" id="ba-badge-after">After: Sashiko Mended</span>
+            <img src="assets/images/service_sashiko.png" width="920" height="520" loading="lazy" id="ba-img-after" alt="Detailed Sashiko embroidered denim jacket with white geometric stitching">
           </div>
 
           <!-- Before Image (Clipped Foreground) -->
           <div class="ba-image ba-before" style="width: 50%;">
-            <span class="ba-badge ba-badge-before">Before: Damaged Denim</span>
-            <img src="https://images.unsplash.com/photo-1582552938357-32b906df40cb?q=80&w=1200&auto=format&fit=crop" alt="Torn denim jeans with hole before repair">
+            <span class="ba-badge ba-badge-before" id="ba-badge-before">Before: Damaged Denim</span>
+            <img src="https://images.unsplash.com/photo-1582552938357-32b906df40cb?q=80&w=1200&auto=format&fit=crop" width="920" height="520" loading="lazy" id="ba-img-before" alt="Torn denim jeans with hole before repair">
           </div>
 
           <!-- Draggable Handle -->
@@ -308,7 +385,7 @@
 
         <div class="ba-controls-instructions">
           <span>👈 Drag handle or use Left/Right Arrow keys</span>
-          <span>Crafted in South Windsor Studio</span>
+          <span id="ba-category-caption">Crafted in South Windsor Studio</span>
         </div>
       </div>
     </div>
@@ -355,19 +432,19 @@
           <div class="calc-group">
             <span class="calc-label">1. Select Garment Type:</span>
             <div class="calc-options-grid">
-              <button class="calc-option-btn active" data-calc-group="garment" data-value="jeans">
+              <button class="calc-option-btn active" data-calc-group="garment" data-value="jeans" aria-pressed="true">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2h12v20H6z"></path></svg>
                 Jeans / Denim
               </button>
-              <button class="calc-option-btn" data-calc-group="garment" data-value="jacket">
+              <button class="calc-option-btn" data-calc-group="garment" data-value="jacket" aria-pressed="false">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path></svg>
                 Jacket / Coat
               </button>
-              <button class="calc-option-btn" data-calc-group="garment" data-value="knitwear">
+              <button class="calc-option-btn" data-calc-group="garment" data-value="knitwear" aria-pressed="false">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle></svg>
                 Knitwear / Wool
               </button>
-              <button class="calc-option-btn" data-calc-group="garment" data-value="dress">
+              <button class="calc-option-btn" data-calc-group="garment" data-value="dress" aria-pressed="false">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L4 22h16z"></path></svg>
                 Dress / Skirt
               </button>
@@ -377,18 +454,47 @@
           <div class="calc-group">
             <span class="calc-label">2. Select Repair Needed:</span>
             <div class="calc-options-grid">
-              <button class="calc-option-btn" data-calc-group="repair" data-value="hole">
+              <button class="calc-option-btn" data-calc-group="repair" data-value="hole" aria-pressed="false">
                 Hole / Tear
               </button>
-              <button class="calc-option-btn active" data-calc-group="repair" data-value="sashiko">
+              <button class="calc-option-btn active" data-calc-group="repair" data-value="sashiko" aria-pressed="true">
                 Sashiko Patch
               </button>
-              <button class="calc-option-btn" data-calc-group="repair" data-value="zipper">
+              <button class="calc-option-btn" data-calc-group="repair" data-value="zipper" aria-pressed="false">
                 Zipper Swap
               </button>
-              <button class="calc-option-btn" data-calc-group="repair" data-value="alteration">
+              <button class="calc-option-btn" data-calc-group="repair" data-value="alteration" aria-pressed="false">
                 Hem / Resizing
               </button>
+            </div>
+          </div>
+
+          <!-- Drag and Drop Photo Upload Section -->
+          <div class="calc-group">
+            <span class="calc-label">3. Upload Garment Photo (Optional):</span>
+            <div class="file-dropzone" id="garment-dropzone">
+              <input type="file" id="garment-photo-input" accept="image/*" class="file-input-hidden" aria-label="Upload garment photo for quick quote">
+              <div class="dropzone-content" id="dropzone-prompt">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="17 8 12 3 7 8"></polyline>
+                  <line x1="12" y1="3" x2="12" y2="15"></line>
+                </svg>
+                <p><strong>Drag & drop garment photo</strong> or <span class="browse-link">browse file</span></p>
+                <span class="file-limits-hint">JPG, PNG or WEBP (Max 10MB)</span>
+              </div>
+              <div class="file-preview-state hidden" id="dropzone-preview">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="preview-icon">
+                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                  <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                  <polyline points="21 15 16 10 5 21"></polyline>
+                </svg>
+                <div class="file-info">
+                  <span id="file-name-display">garment-photo.jpg</span>
+                  <span class="file-status">Photo attached to quote request</span>
+                </div>
+                <button type="button" class="file-remove-btn" id="remove-photo-btn" aria-label="Remove uploaded photo">✕</button>
+              </div>
             </div>
           </div>
         </div>
@@ -419,9 +525,15 @@
             </ul>
           </div>
 
-          <button class="btn btn-accent" style="width: 100%; margin-top: 20px; padding: 12px 20px;" data-open-modal>
-            Book This Repair Now
-          </button>
+          <div class="calc-action-buttons">
+            <button class="btn btn-accent btn-quick-quote" id="btn-quick-quote" style="width: 100%; margin-top: 20px; padding: 14px 20px;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 2L11 13"></path>
+                <path d="M22 2l-7 20-4-9-9-4 20-7z"></path>
+              </svg>
+              Send Photo for Quick Quote
+            </button>
+          </div>
         </div>
       </div>
     </div>
@@ -446,19 +558,19 @@
         </div>
 
         <div class="impact-item fade-in-up">
-          <div class="impact-number" data-target="850" data-suffix="+">0</div>
+          <div class="impact-number" data-target="520" data-suffix="+">0</div>
           <h4>Workshop Students</h4>
           <p>Trained in visible mending craft</p>
         </div>
 
         <div class="impact-item fade-in-up">
-          <div class="impact-number" data-target="1.8" data-suffix=" Tons">0</div>
+          <div class="impact-number" data-target="1.2" data-suffix=" Tons">0</div>
           <h4>Textile Waste Saved</h4>
           <p>Prevented environmental pollution</p>
         </div>
 
         <div class="impact-item fade-in-up">
-          <div class="impact-number" data-target="99" data-suffix="%">0</div>
+          <div class="impact-number" data-target="2800" data-suffix="+">0</div>
           <h4>Satisfied Clients</h4>
           <p>Quality guarantee across Windsor NSW</p>
         </div>
@@ -706,6 +818,81 @@
   </section>
 
   <!-- ==========================================
+       FAQ Accordion Section (Right Above Footer)
+       ========================================== -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="section-header fade-in-up">
+        <div class="section-tag">Got Questions?</div>
+        <h2>Frequently Asked Questions</h2>
+        <p>Everything you need to know about our South Windsor studio drop-offs, mail-in repairs, turnaround times, and workshops.</p>
+      </div>
+
+      <div class="faq-accordion-wrapper fade-in-up">
+        <!-- FAQ Item 1 -->
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false" aria-controls="faq-answer-1" id="faq-btn-1">
+            <span>1. How do I drop off my garments in South Windsor?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="faq-icon">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="faq-panel" id="faq-answer-1" role="region" aria-labelledby="faq-btn-1">
+            <div class="faq-content">
+              <p>You can drop off your garments directly at our studio in South Windsor during business hours (Mon–Wed 10am–4:30pm, Fri 10am–3:30pm). For your convenience, we also provide a secure 24/7 after-hours drop box equipped with tag-and-drop slips right at our studio entrance.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ Item 2 -->
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false" aria-controls="faq-answer-2" id="faq-btn-2">
+            <span>2. Do you offer mail-in mending for clients outside NSW?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="faq-icon">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="faq-panel" id="faq-answer-2" role="region" aria-labelledby="faq-btn-2">
+            <div class="faq-content">
+              <p>Yes! We serve clients Australia-wide through our Australia Post mail-in mending service. Simply submit a quote request online with garment photos. Once approved, post your items to our studio. We carefully repair them and send them back track-and-signed.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ Item 3 -->
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false" aria-controls="faq-answer-3" id="faq-btn-3">
+            <span>3. What is the turnaround time for visible vs. invisible mending?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="faq-icon">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="faq-panel" id="faq-answer-3" role="region" aria-labelledby="faq-btn-3">
+            <div class="faq-content">
+              <p>Standard invisible repairs, seams, and zipper replacements take 1–3 business days. Artisan visible Sashiko hand-stitching takes 3–5 business days due to the intricate handcraft involved. Express 24-hour turnaround is also available upon request.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FAQ Item 4 -->
+        <div class="faq-item">
+          <button class="faq-trigger" aria-expanded="false" aria-controls="faq-answer-4" id="faq-btn-4">
+            <span>4. What materials do I need to bring to a workshop?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="faq-icon">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="faq-panel" id="faq-answer-4" role="region" aria-labelledby="faq-btn-4">
+            <div class="faq-content">
+              <p>All essential mending supplies—including specialized Sashiko needles, Japanese Olympus cotton thread, thimbles, and backing patches—are fully provided! We recommend bringing 1–2 damaged garments (such as jeans, jackets, or knits) that you'd like to work on during class.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
        Interactive Booking Overlay Modal
        ========================================== -->
   <div class="modal-overlay" id="booking-modal" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
@@ -754,7 +941,7 @@
             <textarea id="repair-notes" class="form-control" rows="3" placeholder="Describe the damage, fabric type, or desired sashiko style..."></textarea>
           </div>
 
-          <button type="submit" class="btn btn-accent" style="width: 100%;">
+          <button type="submit" class="btn btn-accent" id="booking-submit-btn" style="width: 100%;">
             Confirm Booking Request
           </button>
         </form>
@@ -763,8 +950,8 @@
   </div>
 
   <!-- Toast Notification Feedback -->
-  <div class="toast-notification" id="toast-notification">
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+  <div class="toast-notification" id="toast-notification" role="status" aria-live="polite">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="toast-icon" id="toast-icon">
       <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
       <polyline points="22 4 12 14.01 9 11.01"></polyline>
     </svg>
@@ -800,6 +987,7 @@
             <li><a href="#estimator">Price Estimator</a></li>
             <li><a href="#impact">Our Impact</a></li>
             <li><a href="#workshops">Workshops</a></li>
+            <li><a href="#faq">FAQ</a></li>
           </ul>
         </div>
 
