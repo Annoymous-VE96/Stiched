@@ -189,7 +189,7 @@ function initBeforeAfterTabs() {
     sashiko: {
       beforeSrc: 'https://images.unsplash.com/photo-1582552938357-32b906df40cb?q=80&w=1200&auto=format&fit=crop',
       beforeBadge: 'Before: Damaged Denim',
-      afterSrc: 'assets/images/service_sashiko.png',
+      afterSrc: '/assets/images/service_sashiko.png',
       afterBadge: 'After: Sashiko Mended',
       caption: 'Crafted in South Windsor Studio',
       altBefore: 'Torn denim jeans with hole before repair',
@@ -207,7 +207,7 @@ function initBeforeAfterTabs() {
     zipper: {
       beforeSrc: 'https://images.unsplash.com/photo-1544441893-675973e31985?q=80&w=1200&auto=format&fit=crop',
       beforeBadge: 'Before: Broken Zip & Mis-fit',
-      afterSrc: 'assets/images/hero_sashiko.png',
+      afterSrc: '/assets/images/hero_sashiko.png',
       afterBadge: 'After: YKK Swap & Tailored',
       caption: 'Heavy duty metal YKK zipper replacement',
       altBefore: 'Garment with split zipper track before replacement',
