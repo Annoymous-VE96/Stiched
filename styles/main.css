@@ -1683,6 +1683,63 @@ p {
   color: rgba(255, 255, 255, 0.5);
 }
 
+.footer-social-wrapper {
+  margin-top: 24px;
+}
+
+.social-label {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 12px;
+}
+
+.social-icon-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.social-icon-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-full);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition-smooth);
+}
+
+.social-icon-btn:hover {
+  background: var(--color-accent);
+  border-color: var(--color-accent);
+  color: #ffffff;
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(200, 90, 50, 0.4);
+}
+
+.community-social-tag {
+  margin-top: 18px;
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.7);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.community-social-tag a {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.community-social-tag a:hover {
+  text-decoration: underline;
+}
+
 .footer-bottom {
   padding-top: 32px;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
@@ -1691,6 +1748,26 @@ p {
   justify-content: space-between;
   color: rgba(255, 255, 255, 0.5);
   font-size: 0.9rem;
+}
+
+.footer-bottom-social-links {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.footer-bottom-social-links a {
+  color: rgba(255, 255, 255, 0.7);
+  transition: var(--transition-fast);
+}
+
+.footer-bottom-social-links a:hover {
+  color: var(--color-accent);
+}
+
+.footer-bottom-social-links .sep {
+  color: rgba(255, 255, 255, 0.3);
 }
 
 /* --- Scroll Fade Animations --- */
